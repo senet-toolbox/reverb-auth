@@ -10,7 +10,7 @@ it.
 
 ## Requirements
 
-Zig 0.16.0, and reverb, pinned by commit in `build.zig.zon`. An app that
+Zig 0.17.0, and reverb, pinned by commit in `build.zig.zon`. An app that
 uses both must pin the same reverb, so they share one `Context`.
 
 ## Usage

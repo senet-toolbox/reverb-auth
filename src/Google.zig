@@ -79,7 +79,7 @@ pub const Provider = struct {
             .response_writer = &body.writer,
         });
         if (resp.status != .ok) {
-            std.log.warn("google userinfo: {d} {s}", .{ @intFromEnum(resp.status), body.written() });
+            std.log.warn("google userinfo: {d} {s}", .{ @backingInt(resp.status), body.written() });
             return error.WrongStatusResponse;
         }
         return body.toOwnedSlice();
@@ -112,7 +112,7 @@ fn postForm(gpa: std.mem.Allocator, url: []const u8, fields: []const [2][]const 
         .response_writer = &body.writer,
     });
     if (resp.status != .ok) {
-        std.log.warn("google token endpoint: {d} {s}", .{ @intFromEnum(resp.status), body.written() });
+        std.log.warn("google token endpoint: {d} {s}", .{ @backingInt(resp.status), body.written() });
         return error.WrongStatusResponse;
     }
     return body.toOwnedSlice();

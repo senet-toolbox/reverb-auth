@@ -2,13 +2,13 @@
     .name = .reverb_auth,
     .version = "0.0.0",
     .fingerprint = 0xbca7d9664f5c6c39,
-    .minimum_zig_version = "0.16.0",
+    .minimum_zig_version = "0.17.0",
     .dependencies = .{
         // Pinned to the reverb an app uses with this package, so the two
         // resolve to one reverb and share its `Context`.
         .reverb = .{
-            .url = "git+https://github.com/senet-toolbox/reverb#5211e508bf0c91c6c2663ef25017936efb85bd24",
-            .hash = "reverb-0.0.0-Gtb4yaeSDADfm6PRi6OxTbyRE-J_VlqD__RZqSABe3m9",
+            .url = "git+https://github.com/senet-toolbox/reverb#4cad318176decda012e132d0916fbd281dbcf16d",
+            .hash = "reverb-0.0.0-Gtb4yd2TDABH9PxCLlN2gzzx5JjCbN_q-TaKWydyQNnT",
         },
     },
     .paths = .{ "build.zig", "build.zig.zon", "src", "LICENSE", "README.md" },
